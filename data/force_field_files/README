@@ -1,0 +1,1 @@
+This directory contains OPLS-AA force-field files (*.ff and *.xyz) in LAMMPS format required for generating LAMMPS input file for running classical MD calculations.

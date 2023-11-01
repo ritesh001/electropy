@@ -1,0 +1,25 @@
+ATOMS
+Cl1   Cl1    35.450   0.9400   lj    3.50   0.49283
+O1    O1     15.990  -0.4350   lj    2.90   0.87864
+O2    O2     15.990  -0.4350   lj    2.90   0.87864
+O3    O3     15.990  -0.4350   lj    2.90   0.87864
+O4    O4     15.990  -0.4350   lj    2.90   0.87864
+
+BONDS
+Cl1 O1   harm   1.506   6339.6
+Cl1 O2   harm   1.506   6339.6
+Cl1 O3   harm   1.506   6339.6
+Cl1 O4   harm   1.506   6339.6
+
+ANGLES
+O1  Cl1 O2   harm   109.5   1739.7
+O1  Cl1 O3   harm   109.5   1739.7
+O1  Cl1 O4   harm   109.5   1739.7
+O2  Cl1 O3   harm   109.5   1739.7
+O2  Cl1 O4   harm   109.5   1739.7
+O3  Cl1 O4   harm   109.5   1739.7
+
+DIHEDRALS
+
+IMPROPERS
+

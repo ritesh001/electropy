@@ -1,0 +1,5 @@
+﻿id,acronym,name,smiles,density,ref_density,oxidative_stability_dft
+cat_00000001,ec,ethylene carbonate,,1.321,,
+cat_00000002,emc,ethyl methyl carbonate,,1.006,,
+cat_00000003,dmc,dimethyl carbonate,COC(=O)OC,1.069,,
+cat_00000004,btfe,,C(C(F)(F)F)OCC(F)(F)F,1.404,,
